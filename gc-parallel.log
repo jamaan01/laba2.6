@@ -1,0 +1,97 @@
+[2026-06-07T21:46:39.219+0300][0.007s][info][gc] Using Parallel
+[2026-06-07T21:46:39.269+0300][0.058s][info][gc,init] Version: 17.0.12+8-LTS-286 (release)
+[2026-06-07T21:46:39.269+0300][0.058s][info][gc,init] CPUs: 6 total, 6 available
+[2026-06-07T21:46:39.269+0300][0.058s][info][gc,init] Memory: 16324M
+[2026-06-07T21:46:39.269+0300][0.058s][info][gc,init] Large Page Support: Disabled
+[2026-06-07T21:46:39.269+0300][0.058s][info][gc,init] NUMA Support: Disabled
+[2026-06-07T21:46:39.269+0300][0.058s][info][gc,init] Compressed Oops: Enabled (32-bit)
+[2026-06-07T21:46:39.269+0300][0.058s][info][gc,init] Alignments: Space 512K, Generation 512K, Heap 2M
+[2026-06-07T21:46:39.269+0300][0.058s][info][gc,init] Heap Min Capacity: 512M
+[2026-06-07T21:46:39.270+0300][0.058s][info][gc,init] Heap Initial Capacity: 512M
+[2026-06-07T21:46:39.270+0300][0.058s][info][gc,init] Heap Max Capacity: 512M
+[2026-06-07T21:46:39.270+0300][0.058s][info][gc,init] Pre-touch: Disabled
+[2026-06-07T21:46:39.270+0300][0.058s][info][gc,init] Parallel Workers: 6
+[2026-06-07T21:46:39.278+0300][0.066s][info][gc,metaspace] CDS archive(s) mapped at: [0x0000023a80000000-0x0000023a80bd0000-0x0000023a80bd0000), size 12386304, SharedBaseAddress: 0x0000023a80000000, ArchiveRelocationMode: 1.
+[2026-06-07T21:46:39.278+0300][0.066s][info][gc,metaspace] Compressed class space mapped at: 0x0000023a81000000-0x0000023ac1000000, reserved size: 1073741824
+[2026-06-07T21:46:39.278+0300][0.066s][info][gc,metaspace] Narrow klass base: 0x0000023a80000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+[2026-06-07T21:46:48.325+0300][9.115s][info][gc,start    ] GC(0) Pause Young (Metadata GC Threshold)
+[2026-06-07T21:46:48.332+0300][9.121s][info][gc,heap     ] GC(0) PSYoungGen: 121348K(153088K)->13209K(153088K) Eden: 121348K(131584K)->0K(131584K) From: 0K(21504K)->13209K(21504K)
+[2026-06-07T21:46:48.332+0300][9.121s][info][gc,heap     ] GC(0) ParOldGen: 0K(349696K)->40K(349696K)
+[2026-06-07T21:46:48.332+0300][9.121s][info][gc,metaspace] GC(0) Metaspace: 21162K(21504K)->21162K(21504K) NonClass: 18273K(18432K)->18273K(18432K) Class: 2889K(3072K)->2889K(3072K)
+[2026-06-07T21:46:48.332+0300][9.121s][info][gc          ] GC(0) Pause Young (Metadata GC Threshold) 118M->12M(491M) 6.820ms
+[2026-06-07T21:46:48.332+0300][9.121s][info][gc,cpu      ] GC(0) User=0.00s Sys=0.00s Real=0.01s
+[2026-06-07T21:46:48.332+0300][9.121s][info][gc,start    ] GC(1) Pause Full (Metadata GC Threshold)
+[2026-06-07T21:46:48.332+0300][9.121s][info][gc,phases,start] GC(1) Marking Phase
+[2026-06-07T21:46:48.338+0300][9.127s][info][gc,phases      ] GC(1) Marking Phase 5.646ms
+[2026-06-07T21:46:48.338+0300][9.127s][info][gc,phases,start] GC(1) Summary Phase
+[2026-06-07T21:46:48.338+0300][9.127s][info][gc,phases      ] GC(1) Summary Phase 0.017ms
+[2026-06-07T21:46:48.338+0300][9.127s][info][gc,phases,start] GC(1) Adjust Roots
+[2026-06-07T21:46:48.340+0300][9.129s][info][gc,phases      ] GC(1) Adjust Roots 1.902ms
+[2026-06-07T21:46:48.340+0300][9.129s][info][gc,phases,start] GC(1) Compaction Phase
+[2026-06-07T21:46:48.348+0300][9.137s][info][gc,phases      ] GC(1) Compaction Phase 7.548ms
+[2026-06-07T21:46:48.348+0300][9.137s][info][gc,phases,start] GC(1) Post Compact
+[2026-06-07T21:46:48.348+0300][9.137s][info][gc,phases      ] GC(1) Post Compact 0.572ms
+[2026-06-07T21:46:48.348+0300][9.137s][info][gc,heap        ] GC(1) PSYoungGen: 13209K(153088K)->0K(153088K) Eden: 0K(131584K)->0K(131584K) From: 13209K(21504K)->0K(21504K)
+[2026-06-07T21:46:48.348+0300][9.137s][info][gc,heap        ] GC(1) ParOldGen: 40K(349696K)->12973K(349696K)
+[2026-06-07T21:46:48.348+0300][9.137s][info][gc,metaspace   ] GC(1) Metaspace: 21162K(21504K)->21162K(21504K) NonClass: 18273K(18432K)->18273K(18432K) Class: 2889K(3072K)->2889K(3072K)
+[2026-06-07T21:46:48.348+0300][9.137s][info][gc             ] GC(1) Pause Full (Metadata GC Threshold) 12M->12M(491M) 15.887ms
+[2026-06-07T21:46:48.348+0300][9.137s][info][gc,cpu         ] GC(1) User=0.09s Sys=0.00s Real=0.02s
+[2026-06-07T21:46:49.422+0300][10.210s][info][gc,start       ] GC(2) Pause Young (Metadata GC Threshold)
+[2026-06-07T21:46:49.426+0300][10.214s][info][gc,heap        ] GC(2) PSYoungGen: 84722K(153088K)->6202K(153088K) Eden: 84722K(131584K)->0K(131584K) From: 0K(21504K)->6202K(21504K)
+[2026-06-07T21:46:49.426+0300][10.214s][info][gc,heap        ] GC(2) ParOldGen: 12973K(349696K)->12981K(349696K)
+[2026-06-07T21:46:49.426+0300][10.214s][info][gc,metaspace   ] GC(2) Metaspace: 35400K(35840K)->35400K(35840K) NonClass: 30262K(30464K)->30262K(30464K) Class: 5137K(5376K)->5137K(5376K)
+[2026-06-07T21:46:49.426+0300][10.214s][info][gc             ] GC(2) Pause Young (Metadata GC Threshold) 95M->18M(491M) 4.024ms
+[2026-06-07T21:46:49.426+0300][10.214s][info][gc,cpu         ] GC(2) User=0.00s Sys=0.00s Real=0.00s
+[2026-06-07T21:46:49.426+0300][10.214s][info][gc,start       ] GC(3) Pause Full (Metadata GC Threshold)
+[2026-06-07T21:46:49.426+0300][10.214s][info][gc,phases,start] GC(3) Marking Phase
+[2026-06-07T21:46:49.434+0300][10.222s][info][gc,phases      ] GC(3) Marking Phase 8.444ms
+[2026-06-07T21:46:49.434+0300][10.222s][info][gc,phases,start] GC(3) Summary Phase
+[2026-06-07T21:46:49.434+0300][10.222s][info][gc,phases      ] GC(3) Summary Phase 0.023ms
+[2026-06-07T21:46:49.434+0300][10.222s][info][gc,phases,start] GC(3) Adjust Roots
+[2026-06-07T21:46:49.437+0300][10.225s][info][gc,phases      ] GC(3) Adjust Roots 3.130ms
+[2026-06-07T21:46:49.437+0300][10.225s][info][gc,phases,start] GC(3) Compaction Phase
+[2026-06-07T21:46:49.449+0300][10.238s][info][gc,phases      ] GC(3) Compaction Phase 12.231ms
+[2026-06-07T21:46:49.449+0300][10.238s][info][gc,phases,start] GC(3) Post Compact
+[2026-06-07T21:46:49.449+0300][10.238s][info][gc,phases      ] GC(3) Post Compact 0.435ms
+[2026-06-07T21:46:49.449+0300][10.238s][info][gc,heap        ] GC(3) PSYoungGen: 6202K(153088K)->0K(153088K) Eden: 0K(131584K)->0K(131584K) From: 6202K(21504K)->0K(21504K)
+[2026-06-07T21:46:49.449+0300][10.238s][info][gc,heap        ] GC(3) ParOldGen: 12981K(349696K)->18786K(349696K)
+[2026-06-07T21:46:49.449+0300][10.238s][info][gc,metaspace   ] GC(3) Metaspace: 35400K(35840K)->35400K(35840K) NonClass: 30262K(30464K)->30262K(30464K) Class: 5137K(5376K)->5137K(5376K)
+[2026-06-07T21:46:49.449+0300][10.238s][info][gc             ] GC(3) Pause Full (Metadata GC Threshold) 18M->18M(491M) 24.517ms
+[2026-06-07T21:46:49.449+0300][10.238s][info][gc,cpu         ] GC(3) User=0.17s Sys=0.00s Real=0.02s
+[2026-06-07T21:46:51.124+0300][11.912s][info][gc,start       ] GC(4) Pause Young (Metadata GC Threshold)
+[2026-06-07T21:46:51.126+0300][11.915s][info][gc,heap        ] GC(4) PSYoungGen: 100592K(153088K)->5110K(153088K) Eden: 100592K(131584K)->0K(131584K) From: 0K(21504K)->5110K(21504K)
+[2026-06-07T21:46:51.126+0300][11.915s][info][gc,heap        ] GC(4) ParOldGen: 18786K(349696K)->18794K(349696K)
+[2026-06-07T21:46:51.126+0300][11.915s][info][gc,metaspace   ] GC(4) Metaspace: 59321K(59776K)->59321K(59776K) NonClass: 50718K(50944K)->50718K(50944K) Class: 8603K(8832K)->8603K(8832K)
+[2026-06-07T21:46:51.126+0300][11.915s][info][gc             ] GC(4) Pause Young (Metadata GC Threshold) 116M->23M(491M) 2.710ms
+[2026-06-07T21:46:51.126+0300][11.915s][info][gc,cpu         ] GC(4) User=0.00s Sys=0.00s Real=0.00s
+[2026-06-07T21:46:51.126+0300][11.915s][info][gc,start       ] GC(5) Pause Full (Metadata GC Threshold)
+[2026-06-07T21:46:51.126+0300][11.915s][info][gc,phases,start] GC(5) Marking Phase
+[2026-06-07T21:46:51.136+0300][11.925s][info][gc,phases      ] GC(5) Marking Phase 9.900ms
+[2026-06-07T21:46:51.136+0300][11.925s][info][gc,phases,start] GC(5) Summary Phase
+[2026-06-07T21:46:51.136+0300][11.925s][info][gc,phases      ] GC(5) Summary Phase 0.015ms
+[2026-06-07T21:46:51.136+0300][11.925s][info][gc,phases,start] GC(5) Adjust Roots
+[2026-06-07T21:46:51.139+0300][11.928s][info][gc,phases      ] GC(5) Adjust Roots 2.942ms
+[2026-06-07T21:46:51.139+0300][11.928s][info][gc,phases,start] GC(5) Compaction Phase
+[2026-06-07T21:46:51.152+0300][11.941s][info][gc,phases      ] GC(5) Compaction Phase 12.818ms
+[2026-06-07T21:46:51.152+0300][11.941s][info][gc,phases,start] GC(5) Post Compact
+[2026-06-07T21:46:51.153+0300][11.941s][info][gc,phases      ] GC(5) Post Compact 0.602ms
+[2026-06-07T21:46:51.153+0300][11.941s][info][gc,heap        ] GC(5) PSYoungGen: 5110K(153088K)->0K(153088K) Eden: 0K(131584K)->0K(131584K) From: 5110K(21504K)->0K(21504K)
+[2026-06-07T21:46:51.153+0300][11.941s][info][gc,heap        ] GC(5) ParOldGen: 18794K(349696K)->23318K(349696K)
+[2026-06-07T21:46:51.153+0300][11.941s][info][gc,metaspace   ] GC(5) Metaspace: 59321K(59776K)->59321K(59776K) NonClass: 50718K(50944K)->50718K(50944K) Class: 8603K(8832K)->8603K(8832K)
+[2026-06-07T21:46:51.153+0300][11.941s][info][gc             ] GC(5) Pause Full (Metadata GC Threshold) 23M->22M(491M) 26.534ms
+[2026-06-07T21:46:51.153+0300][11.941s][info][gc,cpu         ] GC(5) User=0.16s Sys=0.00s Real=0.03s
+[2026-06-07T21:47:08.220+0300][29.009s][info][gc,start       ] GC(6) Pause Young (Allocation Failure)
+[2026-06-07T21:47:08.223+0300][29.011s][info][gc,heap        ] GC(6) PSYoungGen: 131584K(153088K)->3591K(153088K) Eden: 131584K(131584K)->0K(131584K) From: 0K(21504K)->3591K(21504K)
+[2026-06-07T21:47:08.223+0300][29.011s][info][gc,heap        ] GC(6) ParOldGen: 23318K(349696K)->23326K(349696K)
+[2026-06-07T21:47:08.223+0300][29.011s][info][gc,metaspace   ] GC(6) Metaspace: 68837K(69376K)->68837K(69376K) NonClass: 58832K(59136K)->58832K(59136K) Class: 10005K(10240K)->10005K(10240K)
+[2026-06-07T21:47:08.223+0300][29.011s][info][gc             ] GC(6) Pause Young (Allocation Failure) 151M->26M(491M) 2.939ms
+[2026-06-07T21:47:08.223+0300][29.011s][info][gc,cpu         ] GC(6) User=0.00s Sys=0.00s Real=0.00s
+[2026-06-07T21:47:25.955+0300][46.744s][info][gc,heap,exit   ] Heap
+[2026-06-07T21:47:25.955+0300][46.744s][info][gc,heap,exit   ]  PSYoungGen      total 153088K, used 111464K [0x00000000f5580000, 0x0000000100000000, 0x0000000100000000)
+[2026-06-07T21:47:25.955+0300][46.744s][info][gc,heap,exit   ]   eden space 131584K, 81% used [0x00000000f5580000,0x00000000fbed8400,0x00000000fd600000)
+[2026-06-07T21:47:25.955+0300][46.744s][info][gc,heap,exit   ]   from space 21504K, 16% used [0x00000000feb00000,0x00000000fee81c38,0x0000000100000000)
+[2026-06-07T21:47:25.955+0300][46.744s][info][gc,heap,exit   ]   to   space 21504K, 0% used [0x00000000fd600000,0x00000000fd600000,0x00000000feb00000)
+[2026-06-07T21:47:25.955+0300][46.744s][info][gc,heap,exit   ]  ParOldGen       total 349696K, used 23326K [0x00000000e0000000, 0x00000000f5580000, 0x00000000f5580000)
+[2026-06-07T21:47:25.955+0300][46.744s][info][gc,heap,exit   ]   object space 349696K, 6% used [0x00000000e0000000,0x00000000e16c7a80,0x00000000f5580000)
+[2026-06-07T21:47:25.955+0300][46.744s][info][gc,heap,exit   ]  Metaspace       used 68988K, committed 69632K, reserved 1114112K
+[2026-06-07T21:47:25.955+0300][46.744s][info][gc,heap,exit   ]   class space    used 10036K, committed 10368K, reserved 1048576K

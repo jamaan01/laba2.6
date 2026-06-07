@@ -1,0 +1,71 @@
+[2026-06-07T21:47:45.922+0300][0.007s][info][gc] Using Serial
+[2026-06-07T21:47:45.985+0300][0.069s][info][gc,init] Version: 17.0.12+8-LTS-286 (release)
+[2026-06-07T21:47:45.985+0300][0.069s][info][gc,init] CPUs: 6 total, 6 available
+[2026-06-07T21:47:45.985+0300][0.069s][info][gc,init] Memory: 16324M
+[2026-06-07T21:47:45.985+0300][0.069s][info][gc,init] Large Page Support: Disabled
+[2026-06-07T21:47:45.985+0300][0.069s][info][gc,init] NUMA Support: Disabled
+[2026-06-07T21:47:45.985+0300][0.069s][info][gc,init] Compressed Oops: Enabled (32-bit)
+[2026-06-07T21:47:45.985+0300][0.069s][info][gc,init] Heap Min Capacity: 512M
+[2026-06-07T21:47:45.985+0300][0.069s][info][gc,init] Heap Initial Capacity: 512M
+[2026-06-07T21:47:45.985+0300][0.069s][info][gc,init] Heap Max Capacity: 512M
+[2026-06-07T21:47:45.985+0300][0.069s][info][gc,init] Pre-touch: Disabled
+[2026-06-07T21:47:45.992+0300][0.076s][info][gc,metaspace] CDS archive(s) mapped at: [0x000001fc80000000-0x000001fc80bd0000-0x000001fc80bd0000), size 12386304, SharedBaseAddress: 0x000001fc80000000, ArchiveRelocationMode: 1.
+[2026-06-07T21:47:45.992+0300][0.076s][info][gc,metaspace] Compressed class space mapped at: 0x000001fc81000000-0x000001fcc1000000, reserved size: 1073741824
+[2026-06-07T21:47:45.992+0300][0.076s][info][gc,metaspace] Narrow klass base: 0x000001fc80000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+[2026-06-07T21:47:55.034+0300][9.119s][info][gc,start    ] GC(0) Pause Full (Metadata GC Threshold)
+[2026-06-07T21:47:55.034+0300][9.119s][info][gc,phases,start] GC(0) Phase 1: Mark live objects
+[2026-06-07T21:47:55.067+0300][9.152s][info][gc,phases      ] GC(0) Phase 1: Mark live objects 33.035ms
+[2026-06-07T21:47:55.067+0300][9.152s][info][gc,phases,start] GC(0) Phase 2: Compute new object addresses
+[2026-06-07T21:47:55.077+0300][9.162s][info][gc,phases      ] GC(0) Phase 2: Compute new object addresses 9.958ms
+[2026-06-07T21:47:55.077+0300][9.162s][info][gc,phases,start] GC(0) Phase 3: Adjust pointers
+[2026-06-07T21:47:55.085+0300][9.169s][info][gc,phases      ] GC(0) Phase 3: Adjust pointers 7.237ms
+[2026-06-07T21:47:55.085+0300][9.169s][info][gc,phases,start] GC(0) Phase 4: Move objects
+[2026-06-07T21:47:55.093+0300][9.177s][info][gc,phases      ] GC(0) Phase 4: Move objects 8.077ms
+[2026-06-07T21:47:55.094+0300][9.178s][info][gc,heap        ] GC(0) DefNew: 122012K(157248K)->0K(157248K) Eden: 122012K(139776K)->0K(139776K) From: 0K(17472K)->0K(17472K)
+[2026-06-07T21:47:55.094+0300][9.178s][info][gc,heap        ] GC(0) Tenured: 0K(349568K)->12970K(349568K)
+[2026-06-07T21:47:55.094+0300][9.178s][info][gc,metaspace   ] GC(0) Metaspace: 21163K(21504K)->21163K(21504K) NonClass: 18272K(18432K)->18272K(18432K) Class: 2891K(3072K)->2891K(3072K)
+[2026-06-07T21:47:55.094+0300][9.178s][info][gc             ] GC(0) Pause Full (Metadata GC Threshold) 119M->12M(494M) 59.393ms
+[2026-06-07T21:47:55.094+0300][9.178s][info][gc,cpu         ] GC(0) User=0.03s Sys=0.00s Real=0.06s
+[2026-06-07T21:47:55.971+0300][10.055s][info][gc,start       ] GC(1) Pause Full (Metadata GC Threshold)
+[2026-06-07T21:47:55.971+0300][10.055s][info][gc,phases,start] GC(1) Phase 1: Mark live objects
+[2026-06-07T21:47:55.989+0300][10.073s][info][gc,phases      ] GC(1) Phase 1: Mark live objects 18.259ms
+[2026-06-07T21:47:55.989+0300][10.073s][info][gc,phases,start] GC(1) Phase 2: Compute new object addresses
+[2026-06-07T21:47:56.000+0300][10.085s][info][gc,phases      ] GC(1) Phase 2: Compute new object addresses 11.290ms
+[2026-06-07T21:47:56.000+0300][10.085s][info][gc,phases,start] GC(1) Phase 3: Adjust pointers
+[2026-06-07T21:47:56.011+0300][10.095s][info][gc,phases      ] GC(1) Phase 3: Adjust pointers 10.552ms
+[2026-06-07T21:47:56.011+0300][10.095s][info][gc,phases,start] GC(1) Phase 4: Move objects
+[2026-06-07T21:47:56.016+0300][10.100s][info][gc,phases      ] GC(1) Phase 4: Move objects 4.711ms
+[2026-06-07T21:47:56.016+0300][10.100s][info][gc,heap        ] GC(1) DefNew: 85508K(157248K)->0K(157248K) Eden: 85508K(139776K)->0K(139776K) From: 0K(17472K)->0K(17472K)
+[2026-06-07T21:47:56.016+0300][10.100s][info][gc,heap        ] GC(1) Tenured: 12970K(349568K)->19055K(349568K)
+[2026-06-07T21:47:56.016+0300][10.100s][info][gc,metaspace   ] GC(1) Metaspace: 35402K(35840K)->35402K(35840K) NonClass: 30261K(30464K)->30261K(30464K) Class: 5140K(5376K)->5140K(5376K)
+[2026-06-07T21:47:56.016+0300][10.100s][info][gc             ] GC(1) Pause Full (Metadata GC Threshold) 96M->18M(494M) 45.483ms
+[2026-06-07T21:47:56.016+0300][10.100s][info][gc,cpu         ] GC(1) User=0.05s Sys=0.00s Real=0.05s
+[2026-06-07T21:47:57.485+0300][11.569s][info][gc,start       ] GC(2) Pause Full (Metadata GC Threshold)
+[2026-06-07T21:47:57.485+0300][11.569s][info][gc,phases,start] GC(2) Phase 1: Mark live objects
+[2026-06-07T21:47:57.511+0300][11.595s][info][gc,phases      ] GC(2) Phase 1: Mark live objects 26.117ms
+[2026-06-07T21:47:57.511+0300][11.595s][info][gc,phases,start] GC(2) Phase 2: Compute new object addresses
+[2026-06-07T21:47:57.524+0300][11.608s][info][gc,phases      ] GC(2) Phase 2: Compute new object addresses 12.910ms
+[2026-06-07T21:47:57.524+0300][11.608s][info][gc,phases,start] GC(2) Phase 3: Adjust pointers
+[2026-06-07T21:47:57.536+0300][11.621s][info][gc,phases      ] GC(2) Phase 3: Adjust pointers 12.551ms
+[2026-06-07T21:47:57.536+0300][11.621s][info][gc,phases,start] GC(2) Phase 4: Move objects
+[2026-06-07T21:47:57.540+0300][11.624s][info][gc,phases      ] GC(2) Phase 4: Move objects 3.378ms
+[2026-06-07T21:47:57.540+0300][11.625s][info][gc,heap        ] GC(2) DefNew: 100974K(157248K)->0K(157248K) Eden: 100974K(139776K)->0K(139776K) From: 0K(17472K)->0K(17472K)
+[2026-06-07T21:47:57.540+0300][11.625s][info][gc,heap        ] GC(2) Tenured: 19055K(349568K)->23987K(349568K)
+[2026-06-07T21:47:57.540+0300][11.625s][info][gc,metaspace   ] GC(2) Metaspace: 59320K(59776K)->59320K(59776K) NonClass: 50717K(50944K)->50717K(50944K) Class: 8602K(8832K)->8602K(8832K)
+[2026-06-07T21:47:57.540+0300][11.625s][info][gc             ] GC(2) Pause Full (Metadata GC Threshold) 117M->23M(494M) 55.860ms
+[2026-06-07T21:47:57.540+0300][11.625s][info][gc,cpu         ] GC(2) User=0.05s Sys=0.02s Real=0.06s
+[2026-06-07T21:48:26.135+0300][40.219s][info][gc,start       ] GC(3) Pause Young (Allocation Failure)
+[2026-06-07T21:48:26.145+0300][40.229s][info][gc,heap        ] GC(3) DefNew: 139776K(157248K)->3512K(157248K) Eden: 139776K(139776K)->0K(139776K) From: 0K(17472K)->3512K(17472K)
+[2026-06-07T21:48:26.145+0300][40.229s][info][gc,heap        ] GC(3) Tenured: 23987K(349568K)->23987K(349568K)
+[2026-06-07T21:48:26.145+0300][40.229s][info][gc,metaspace   ] GC(3) Metaspace: 68864K(69440K)->68864K(69440K) NonClass: 58850K(59200K)->58850K(59200K) Class: 10014K(10240K)->10014K(10240K)
+[2026-06-07T21:48:26.145+0300][40.229s][info][gc             ] GC(3) Pause Young (Allocation Failure) 159M->26M(494M) 10.497ms
+[2026-06-07T21:48:26.145+0300][40.229s][info][gc,cpu         ] GC(3) User=0.00s Sys=0.00s Real=0.01s
+[2026-06-07T21:48:42.719+0300][56.804s][info][gc,heap,exit   ] Heap
+[2026-06-07T21:48:42.720+0300][56.804s][info][gc,heap,exit   ]  def new generation   total 157248K, used 103680K [0x00000000e0000000, 0x00000000eaaa0000, 0x00000000eaaa0000)
+[2026-06-07T21:48:42.720+0300][56.804s][info][gc,heap,exit   ]   eden space 139776K,  71% used [0x00000000e0000000, 0x00000000e61d2268, 0x00000000e8880000)
+[2026-06-07T21:48:42.720+0300][56.804s][info][gc,heap,exit   ]   from space 17472K,  20% used [0x00000000e9990000, 0x00000000e9cfe060, 0x00000000eaaa0000)
+[2026-06-07T21:48:42.720+0300][56.804s][info][gc,heap,exit   ]   to   space 17472K,   0% used [0x00000000e8880000, 0x00000000e8880000, 0x00000000e9990000)
+[2026-06-07T21:48:42.720+0300][56.804s][info][gc,heap,exit   ]  tenured generation   total 349568K, used 23987K [0x00000000eaaa0000, 0x0000000100000000, 0x0000000100000000)
+[2026-06-07T21:48:42.720+0300][56.804s][info][gc,heap,exit   ]    the space 349568K,   6% used [0x00000000eaaa0000, 0x00000000ec20ce58, 0x00000000ec20d000, 0x0000000100000000)
+[2026-06-07T21:48:42.720+0300][56.804s][info][gc,heap,exit   ]  Metaspace       used 69015K, committed 69696K, reserved 1114112K
+[2026-06-07T21:48:42.720+0300][56.804s][info][gc,heap,exit   ]   class space    used 10046K, committed 10368K, reserved 1048576K
